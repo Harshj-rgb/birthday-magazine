@@ -1,0 +1,285 @@
+/* ==========================================================================
+   Responsive — THE VOGUE Birthday Magazine
+   Breakpoints: 480px (mobile), 768px (tablet), 1024px (laptop), 1440px+ (desktop)
+   ========================================================================== */
+
+/* ---------- Mobile (≤ 480px) ---------- */
+@media (max-width: 480px) {
+  .magazine-wrapper {
+    padding: 0.5rem;
+  }
+
+  .page {
+    padding: 1.5rem 1.2rem;
+  }
+
+  .cover-page .masthead {
+    font-size: clamp(2.2rem, 14vw, 3.5rem);
+    letter-spacing: 0.15em;
+  }
+
+  .cover-page .cover-taglines {
+    gap: 0.3rem;
+  }
+
+  .cover-page .cover-tagline {
+    font-size: 0.55rem;
+  }
+
+  .cover-person-name {
+    font-size: clamp(2rem, 10vw, 3.5rem);
+  }
+
+  .spread-layout--full-bleed {
+    grid-template-columns: 1fr;
+    grid-template-rows: 55% 45%;
+  }
+
+  .spread-layout--overlay .spread-text-overlay {
+    padding: 1rem;
+  }
+
+  .spread-layout--two-col {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .floating-controls {
+    bottom: 70px;
+    right: 12px;
+    gap: 0.4rem;
+  }
+
+  .floating-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  /* Nav controls responsive */
+  .nav-controls {
+    bottom: 10px;
+    gap: 0.5rem;
+  }
+
+  .nav-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .nav-page-indicator {
+    font-size: 0.6rem;
+    padding: 0.3rem 0.8rem;
+    min-width: 60px;
+  }
+
+  .page-indicator {
+    bottom: 12px;
+    font-size: 0.65rem;
+  }
+
+  .intro-stack .magazine-mock {
+    width: 140px;
+    height: 190px;
+  }
+
+  .click-to-start h1 {
+    font-size: clamp(1.5rem, 8vw, 2.5rem);
+  }
+
+  /* -- Ending page responsive improvements -- */
+  .ending-page .ending-frame {
+    padding: 1.5rem 1rem;
+    margin: 1rem;
+    width: calc(100% - 2rem);
+    height: calc(100% - 2rem);
+    gap: 0.8rem;
+  }
+
+  .ending-page .ending-message {
+    font-size: clamp(0.72rem, 3.2vw, 0.88rem);
+    line-height: 1.75;
+    max-width: 95%;
+    padding: 0 0.5rem;
+  }
+
+  .ending-page .ending-name {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .ending-page .ending-photo {
+    width: 70px;
+    height: 70px;
+  }
+
+  .ending-actions {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .ending-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* -- Pre-ending page responsive -- */
+  .page--dark .page-content {
+    gap: 0.8rem !important;
+  }
+
+  .page--dark .page-content .body-text.text-end-message {
+    max-width: 95%;
+    font-size: clamp(0.78rem, 3vw, 0.95rem);
+    line-height: 1.7;
+    padding: 0 0.5rem;
+  }
+
+  .toast-notification {
+    left: 1rem;
+    right: 1rem;
+    max-width: none;
+    transform: translateX(0) translateY(20px);
+    bottom: 80px;
+  }
+
+  .toast-notification.show {
+    transform: translateX(0) translateY(0);
+  }
+}
+
+/* ---------- Small Tablets (481px – 768px) ---------- */
+@media (min-width: 481px) and (max-width: 768px) {
+  .magazine-wrapper {
+    padding: 1rem;
+  }
+
+  .page {
+    padding: 2rem 1.5rem;
+  }
+
+  .cover-page .masthead {
+    font-size: clamp(3rem, 10vw, 5rem);
+  }
+
+  .spread-layout--full-bleed {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .spread-layout--two-col {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .intro-stack .magazine-mock {
+    width: 180px;
+    height: 245px;
+  }
+
+  .ending-page .ending-message {
+    font-size: clamp(0.8rem, 2vw, 1rem);
+    max-width: 90%;
+  }
+
+  .nav-controls {
+    bottom: 15px;
+    gap: 0.7rem;
+  }
+
+  .floating-controls {
+    bottom: 70px;
+  }
+}
+
+/* ---------- Tablets / Small Laptops (769px – 1024px) ---------- */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .magazine-wrapper {
+    padding: 1.5rem;
+  }
+
+  .page {
+    padding: 2.5rem 2rem;
+  }
+
+  .intro-stack .magazine-mock {
+    width: 220px;
+    height: 300px;
+  }
+
+  .ending-page .ending-message {
+    max-width: 85%;
+  }
+}
+
+/* ---------- Laptops (1025px – 1440px) ---------- */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .magazine-wrapper {
+    padding: 2rem;
+  }
+}
+
+/* ---------- Large Desktops (1441px+) ---------- */
+@media (min-width: 1441px) {
+  .magazine-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2.5rem;
+  }
+
+  .page {
+    padding: 3.5rem 3rem;
+  }
+}
+
+/* ---------- Touch Device Overrides ---------- */
+@media (hover: none) and (pointer: coarse) {
+  /* Remove cursor hints on touch devices — rely on swipe */
+  .magazine-container {
+    cursor: default !important;
+  }
+
+  .floating-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  .nav-btn {
+    width: 46px;
+    height: 46px;
+  }
+
+  /* Slightly larger tap targets */
+  .ending-actions .btn {
+    padding: 0.9rem 2rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* ---------- Reduced Motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .shimmer-teal {
+    animation: none;
+    -webkit-text-fill-color: var(--color-teal);
+  }
+}
+
+/* ---------- Print ---------- */
+@media print {
+  .floating-controls,
+  .page-indicator,
+  .nav-controls,
+  .click-to-start-overlay,
+  .intro-container,
+  .toast-notification {
+    display: none !important;
+  }
+
+  .page {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

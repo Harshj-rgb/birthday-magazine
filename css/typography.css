@@ -1,0 +1,165 @@
+/* ==========================================================================
+   Typography System — THE VOGUE Birthday Magazine
+   Google Fonts: Playfair Display (serif), Inter (sans-serif), Great Vibes (script)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap');
+
+/* ---------- Base Reset ---------- */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--color-white);
+  background: var(--color-black);
+}
+
+/* ---------- Headline Serif ---------- */
+.headline-serif {
+  font-family: 'Playfair Display', 'Georgia', serif;
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.headline-serif--italic {
+  font-style: italic;
+  font-weight: 700;
+  text-transform: none;
+}
+
+/* ---------- Subhead Sans ---------- */
+.subhead-sans {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+/* ---------- Body Text ---------- */
+.body-text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  line-height: 1.75;
+  letter-spacing: 0.01em;
+}
+
+/* ---------- Script / Handwritten ---------- */
+.caption-script {
+  font-family: 'Great Vibes', cursive;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Fluid Sizes ---------- */
+.text-cover-title {
+  font-size: clamp(3rem, 8vw + 1rem, 7rem);
+}
+
+.text-cover-subtitle {
+  font-size: clamp(0.7rem, 1.5vw, 1rem);
+}
+
+.text-spread-headline {
+  font-size: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.text-spread-caption {
+  font-size: clamp(1rem, 2vw, 1.6rem);
+}
+
+.text-spread-body {
+  font-size: clamp(0.8rem, 1.2vw, 1rem);
+}
+
+.text-script-large {
+  font-size: clamp(1.8rem, 4vw, 3.5rem);
+}
+
+.text-script-small {
+  font-size: clamp(1rem, 2vw, 1.5rem);
+}
+
+.text-end-message {
+  font-size: clamp(1rem, 1.8vw, 1.4rem);
+}
+
+/* ---------- Decorative Elements ---------- */
+.text-teal {
+  color: var(--color-teal);
+}
+
+.text-teal-light {
+  color: var(--color-teal-light);
+}
+
+.text-cream {
+  color: var(--color-cream);
+}
+
+.text-black {
+  color: var(--color-black);
+}
+
+.text-white {
+  color: var(--color-white);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Thin editorial rule line */
+.rule-line {
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-teal), transparent);
+  margin: 1rem auto;
+  border: none;
+}
+
+.rule-line--wide {
+  width: 120px;
+}
+
+/* Masthead / Magazine title styling */
+.masthead {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: clamp(3.5rem, 10vw, 8rem);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--color-white);
+  text-shadow: 0 2px 20px rgba(7, 101, 133, 0.4);
+}
+
+/* Pull-quote style */
+.pull-quote {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.2rem, 2.5vw, 2rem);
+  line-height: 1.5;
+  color: var(--color-teal);
+  border-left: 2px solid var(--color-teal);
+  padding-left: 1.5rem;
+  margin: 1.5rem 0;
+}

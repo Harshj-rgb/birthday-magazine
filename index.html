@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE VOGUE — Birthday Magazine | Special Edition</title>
+  <meta name="description" content="A special birthday magazine celebrating you — curated with love, editorial style.">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="THE VOGUE — Birthday Magazine | Special Edition">
+  <meta property="og:description" content="A special birthday magazine made just for you ✨">
+  <meta property="og:image" content="assets/images/cover.jpg">
+  <meta property="og:url" content="">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="THE VOGUE — Birthday Magazine | Special Edition">
+  <meta name="twitter:description" content="A special birthday magazine made just for you ✨">
+  <meta name="twitter:image" content="assets/images/cover.jpg">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <style>
+    /* Inline critical styles to prevent FOUC */
+    body {
+      background: #0A0A0A;
+      margin: 0;
+      overflow: hidden;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       LOADING SPINNER
+       ============================================================ -->
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="spinner"></div>
+    <p class="loading-text">Preparing your magazine…</p>
+  </div>
+
+  <!-- ============================================================
+       CLICK-TO-START OVERLAY
+       ============================================================ -->
+  <div class="click-to-start-overlay hidden" id="clickToStart">
+    <h1>THE VOGUE</h1>
+    <div class="decorative-line"></div>
+    <p class="cta-line">Click anywhere to begin</p>
+  </div>
+
+  <!-- ============================================================
+       INTRO ANIMATION CONTAINER
+       ============================================================ -->
+  <div class="intro-container hidden" id="introContainer">
+    <div class="intro-stack">
+      <!-- Background decorative magazines -->
+      <div class="magazine-mock magazine-mock--bg1">
+        <div
+          style="width:100%;height:100%;background:linear-gradient(135deg,#2a2a2a,#1a1a1a);display:flex;align-items:center;justify-content:center;">
+          <span
+            style="font-family:'Playfair Display',serif;color:#555;font-size:1.8rem;letter-spacing:0.2em;text-transform:uppercase;">Style</span>
+        </div>
+      </div>
+      <div class="magazine-mock magazine-mock--bg2">
+        <div
+          style="width:100%;height:100%;background:linear-gradient(135deg,#333,#222);display:flex;align-items:center;justify-content:center;">
+          <span
+            style="font-family:'Playfair Display',serif;color:#666;font-size:1.8rem;letter-spacing:0.2em;text-transform:uppercase;">Luxe</span>
+        </div>
+      </div>
+      <div class="magazine-mock magazine-mock--bg3">
+        <div
+          style="width:100%;height:100%;background:linear-gradient(135deg,#3a3a3a,#252525);display:flex;align-items:center;justify-content:center;">
+          <span
+            style="font-family:'Playfair Display',serif;color:#777;font-size:1.8rem;letter-spacing:0.2em;text-transform:uppercase;">Élite</span>
+        </div>
+      </div>
+      <!-- Main birthday magazine -->
+      <div class="magazine-mock magazine-mock--main">
+        <div
+          style="width:100%;height:100%;background:var(--color-cream,#F5F0E8);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.5rem;">
+          <span
+            style="font-family:'Inter',sans-serif;font-size:0.5rem;letter-spacing:0.35em;text-transform:uppercase;color:#999;">August
+            2026 · Special Edition</span>
+          <span
+            style="font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:900;letter-spacing:0.2em;text-transform:uppercase;color:#0A0A0A;">THE
+            VOGUE</span>
+          <span style="width:40px;height:1px;background:#076585;"></span>
+          <span
+            style="font-family:'Inter',sans-serif;font-size:0.45rem;letter-spacing:0.2em;text-transform:uppercase;color:#999;">Birthday
+            Issue</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MAGAZINE FLIPBOOK — 10 PAGES
+       Each page has CUSTOMISE comments showing where to:
+       - Add your own photos (replace the src="..." in <img> tags)
+       - Edit headlines and body text
+       ============================================================ -->
+  <div class="magazine-wrapper" id="magazineWrapper">
+    <div class="magazine-container" id="magazine">
+
+      <!-- ==================== PAGE 1: COVER (Vogue Style) ==================== -->
+      <!--
+        CUSTOMISE COVER:
+        - Replace the cover image src below with the birthday person's photo
+        - The photo should be portrait orientation, ideally showing the person
+          from waist up so they appear prominently on the cover
+        - Edit the person's name in the <p class="cover-person-name"> tag
+        - Edit the cover quote in the <p class="cover-quote"> tag
+        - Edit the taglines in the <p class="cover-tagline"> tags
+      -->
+      <div class="page cover-page" data-density="hard">
+        <h1 class="masthead masthead-bg">The Vogue</h1>
+        <div class="cover-bg">
+          <!-- CUSTOMISE: Replace with birthday person's cover photo (portrait, high quality) -->
+          <img src="assets/images/Pic .jpeg" loading="eager">
+        </div>
+        <div class="cover-gradient"></div>
+        <div class="cover-content">
+          <div class="cover-top">
+            <!-- CUSTOMISE: Edit the date below -->
+            <p class="cover-dateline">August 2026 · Special Edition</p>
+            <p class="cover-dateline" style="margin-top: 0.3rem;">✦ The Birthday Issue ✦</p>
+          </div>
+          <div class="cover-bottom">
+            <div class="cover-taglines">
+              <!-- CUSTOMISE: Edit cover taglines -->
+              <p class="cover-tagline">Glimpse of Her</p>
+              <p class="cover-tagline cover-tagline--teal">Celebrating the One & Only</p>
+              <p class="cover-tagline">Memories · Love · Joy</p>
+            </div>
+            <!-- CUSTOMISE: Edit the birthday person's name below -->
+            <p class="cover-person-name">Shravya Shetty</p>
+            <!-- CUSTOMISE: Edit the cover quote -->
+            <p class="cover-quote">"The most beautiful thing you can wear is confidence."</p>
+          </div>
+        </div>
+        <!-- Share button on cover -->
+        <button class="cover-share-btn" id="coverShareBtn" aria-label="Share this magazine">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- ==================== PAGE 2: INTRO LETTER ==================== -->
+      <!--
+        CUSTOMISE PAGE 2 — Intro Letter:
+        - Edit the greeting in <h2 class="letter-greeting">
+        - Edit the letter body text in <p class="letter-body">
+        - Edit the sign-off in <p class="letter-sign">
+      -->
+      <div class="page letter-page">
+        <div class="page-content">
+          <span class="rule-line"></span>
+          <!-- CUSTOMISE: Edit greeting -->
+          <h2 class="letter-greeting">Happy Birthday</h2>
+          <span class="rule-line rule-line--wide"></span>
+          <!-- CUSTOMISE: Edit the letter body message -->
+          <p class="letter-body">
+            This is not just a collection of photos, it's a small
+            reminder that YOU are important.
+            <br><br>
+            Flip through these pages and remember you are extraordinary,
+            you are cherished, and this day belongs to you.
+          </p>
+          <span class="rule-line"></span>
+          <!-- CUSTOMISE: Edit sign-off -->
+          <p class="letter-sign">Made with Love</p>
+        </div>
+      </div>
+
+      <!-- ==================== PAGE 3: SPREAD 1 — Full Bleed Left ==================== -->
+      <!--
+        CUSTOMISE PAGE 3 — Photo Spread (Full Bleed):
+        - Replace the image src with your photo
+        - Edit the headline in <h3>
+        - Edit the body text in <p class="body-text">
+        - Edit the caption quote in <p class="caption-script">
+      -->
+      <div class="page spread-layout--full-bleed">
+        <div class="spread-photo">
+          <!-- CUSTOMISE: Replace with your photo -->
+          <img src="assets/images/Pic 1.jpeg" alt="Spread photo 1">
+        </div>
+        <div class="spread-text page-content">
+          <span class="rule-line" style="margin: 0 0 1rem 0;"></span>
+          <!-- CUSTOMISE: Edit headline -->
+          <h3 class="headline-serif text-spread-headline" style="color: var(--color-black);">The Way You Light Up</h3>
+          <!-- CUSTOMISE: Edit body text -->
+          <p class="body-text text-spread-body" style="color: #555;">
+            There's something about the way you carry sunshine wherever you go.
+            This moment — effortless, luminous — is exactly how the world sees you.
+          </p>
+          <!-- CUSTOMISE: Edit caption quote -->
+          <p class="caption-script text-script-small text-teal" style="margin-top: auto;">
+            "She was like the sun — warm, radiant, impossible to look away from."
+          </p>
+          <span class="rule-line" style="margin: 1rem 0 0 0;"></span>
+        </div>
+      </div>
+
+      <!-- ==================== PAGE 4: SPREAD 2 — Overlay ==================== -->
+      <!--
+        CUSTOMISE PAGE 4 — Photo with Text Overlay:
+        - Replace the background image src with your photo
+        - Edit the headline in <h3>
+        - Edit the body text in <p class="body-text">
+        - Edit the caption quote in <p class="caption-script">
+      -->
+      <div class="page spread-layout--overlay">
+        <div class="spread-bg-photo">
+          <!-- CUSTOMISE: Replace with your photo -->
+          <img src="assets/images/Pic 6.jpeg" alt="Spread photo 2">
+        </div>
+        <div class="spread-overlay-gradient"></div>
+        <div class="spread-text-overlay page-content">
+          <!-- CUSTOMISE: Edit headline -->
+          <h3 class="headline-serif text-spread-headline text-white">Adventures & Wild Hearts</h3>
+          <!-- CUSTOMISE: Edit body text -->
+          <p class="body-text text-spread-body" style="color: rgba(250,250,250,0.85);">
+            Every adventure with you feels like the first page of the best story ever written.
+          </p>
+          <!-- CUSTOMISE: Edit caption quote -->
+          <p class="caption-script text-script-small" style="color: var(--color-teal-light);">
+            "Not all who wander are lost some are just looking for the next great memory."
+          </p>
+        </div>
+      </div>
+
+      <!-- ==================== PAGE 5: SPREAD 3 — Two Column ==================== -->
+      <!--
+        CUSTOMISE PAGE 5 — Two Photo Grid + Quote:
+        - Replace both image src values with your photos
+        - Edit the pull-quote text in <p class="pull-quote">
+      -->
+      <div class="page spread-layout--two-col">
+        <div class="spread-photo-cell">
+          <!-- CUSTOMISE: Replace with your photo (left) -->
+          <div class="spread-photo-cell">
+            <!-- CUSTOMISE: Replace with your photo (right) -->
+            <img src="assets/images/Pic 3.jpeg" alt="Spread photo 3b">
+          </div>
+          <div class="spread-quote-cell page-content">
+            <span class="rule-line"></span>
+            <!-- CUSTOMISE: Edit the quote -->
+            <p class="pull-quote" style="border-left: none; text-align: center; padding: 0;">
+              "Two photos, one truth you make everything more beautiful."
+            </p>
+            <span class="rule-line"></span>
+          </div>
+        </div>
+
+        <!-- ==================== PAGE 6: SPREAD 4 — Full Bleed Left ==================== -->
+        <!--
+        CUSTOMISE PAGE 6 — Photo Spread (Full Bleed):
+        - Replace the image src with your photo
+        - Edit the headline in <h3>
+        - Edit the body text in <p class="body-text">
+        - Edit the caption quote in <p class="caption-script">
+      -->
+        <div class="page spread-layout--full-bleed">
+          <div class="spread-photo">
+            <!-- CUSTOMISE: Replace with your photo -->
+            <img src="https://picsum.photos/id/1074/800/1100" alt="Spread photo 4">
+          </div>
+          <div class="spread-text page-content">
+            <span class="rule-line" style="margin: 0 0 1rem 0;"></span>
+            <!-- CUSTOMISE: Edit headline -->
+            <h3 class="headline-serif text-spread-headline" style="color: var(--color-black);">Quiet Moments</h3>
+            <!-- CUSTOMISE: Edit body text -->
+            <p class="body-text text-spread-body" style="color: #555;">
+              Not every moment needs to be loud to be meaningful.
+              Sometimes it's the quiet ones the stolen glances, the soft smiles —
+              that say the most.
+            </p>
+            <!-- CUSTOMISE: Edit caption quote -->
+            <p class="caption-script text-script-small text-teal" style="margin-top: auto;">
+              "In the silence between us, I found everything I ever needed."
+            </p>
+            <span class="rule-line" style="margin: 1rem 0 0 0;"></span>
+          </div>
+        </div>
+
+        <!-- ==================== PAGE 7: SPREAD 5 — Overlay ==================== -->
+        <!--
+        CUSTOMISE PAGE 7 — Photo with Text Overlay:
+        - Replace the background image src with your photo
+        - Edit the headline in <h3>
+        - Edit the body text in <p class="body-text">
+        - Edit the caption quote in <p class="caption-script">
+      -->
+        <div class="page spread-layout--overlay">
+          <div class="spread-bg-photo">
+            <!-- CUSTOMISE: Replace with your photo -->
+            <img src="assets/images/Pic 4.jpeg" alt="Spread photo 5">
+          </div>
+          <div class="spread-overlay-gradient"></div>
+          <div class="spread-text-overlay page-content">
+            <!-- CUSTOMISE: Edit headline -->
+            <h3 class="headline-serif text-spread-headline text-white">Golden Hours</h3>
+            <!-- CUSTOMISE: Edit body text -->
+            <p class="body-text text-spread-body" style="color: rgba(250,250,250,0.85);">
+              They say golden hour only lasts a few minutes. But with you, every hour feels golden.
+            </p>
+            <!-- CUSTOMISE: Edit caption quote -->
+            <p class="caption-script text-script-small" style="color: var(--color-teal-light);">
+              "The best things in life aren't things they're moments, and you are my favourite one."
+            </p>
+          </div>
+        </div>
+
+        <!-- ==================== PAGE 8: SPREAD 6 — Two Column ==================== -->
+        <!--
+        CUSTOMISE PAGE 8 — Two Photo Grid + Quote:
+        - Replace both image src values with your photos
+        - Edit the pull-quote text in <p class="pull-quote">
+      -->
+        <div class="page spread-layout--two-col">
+          <div class="spread-photo-cell">
+            <!-- CUSTOMISE: Replace with your photo (left) -->
+            <img src="assets/images/Pic 7.jpeg" alt="Spread photo 6a">
+          </div>
+          <div class="spread-photo-cell">
+            <!-- CUSTOMISE: Replace with your photo (right) -->
+            <img src="assets/images/Pic 8.jpeg" alt="Spread photo 6b">
+          </div>
+          <div class="spread-quote-cell page-content">
+            <span class="rule-line"></span>
+            <!-- CUSTOMISE: Edit the quote -->
+            <p class="pull-quote" style="border-left: none; text-align: center; padding: 0;">
+              "A year older, a year bolder and still the most beautiful soul I know."
+            </p>
+            <span class="rule-line"></span>
+          </div>
+        </div>
+
+        <!-- ==================== PAGE 9: PRE-ENDING / FINAL PHOTO ==================== -->
+        <!--
+        CUSTOMISE PAGE 9 — Final Photo Tribute:
+        - Replace the portrait image src with your photo (square crop, 400x400 recommended)
+        - Edit the "The Final Frame" label text
+        - Edit the person's name in <h2 class="caption-script">
+        - Edit the tribute message in <p class="body-text">
+      -->
+        <div class="page page--dark"
+          style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.5rem;padding:2.5rem;">
+          <div class="page-content" style="display:flex;flex-direction:column;align-items:center;gap:1.2rem;">
+            <!-- CUSTOMISE: Edit the section label -->
+            <p class="subhead-sans" style="font-size:0.6rem;letter-spacing:0.35em;color:var(--color-teal);">The Final
+              Frame</p>
+            <span class="rule-line rule-line--wide"></span>
+            <div
+              style="width:200px;height:200px;border-radius:50%;overflow:hidden;border:2px solid var(--color-teal);box-shadow:0 0 40px rgba(7,101,133,0.2);">
+              <!-- CUSTOMISE: Replace with a portrait photo of the birthday person (square crop) -->
+              <img src="assets/images/Pic 5.jpeg" alt="Final portrait" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+            <!-- CUSTOMISE: Edit the person's name -->
+            <h2 class="caption-script text-script-large text-teal">Chikkamma</h2>
+            <!-- CUSTOMISE: Edit the tribute message -->
+            <p class="body-text text-end-message" style="color:var(--color-cream);max-width:85%;padding:0 1rem;">
+              The world became a better place the day you were born.
+              Here's to another year of making it shine.
+            </p>
+            <span class="rule-line"></span>
+          </div>
+        </div>
+
+        <!-- ==================== PAGE 10: ENDING PAGE ==================== -->
+        <!--
+        CUSTOMISE PAGE 10 — Ending / Farewell:
+        - Replace the closing photo src with your photo (small, square crop)
+        - Edit the person's name in <h2 class="ending-name">
+        - Edit the typewriter message in the TYPEWRITER_TEXT variable
+          in the <script> section at the bottom of this file
+        - Edit the "Happy Birthday · With Love · Forever" subtitle
+      -->
+        <div class="page ending-page" data-density="hard">
+          <div class="ending-frame">
+            <p class="ending-flourish">✦</p>
+            <div class="ending-photo">
+              <!-- CUSTOMISE: Replace with a closing photo of the birthday person -->
+              <img src="assets/images/Pic 6.jpeg" alt="Closing photo">
+            </div>
+            <div class="ending-message" id="typewriterTarget">
+              <!-- Typewriter text will be injected here -->
+            </div>
+            <span class="rule-line rule-line--wide"></span>
+            <!-- CUSTOMISE: Edit the person's name -->
+            <h2 class="ending-name shimmer-teal"></h2>
+            <!-- CUSTOMISE: Edit the subtitle -->
+            <p class="subhead-sans" style="font-size:0.55rem;letter-spacing:0.3em;color:var(--color-teal-light);">Happy
+              Birthday · With Love · Forever</p>
+            <div class="ending-actions">
+              <button class="btn btn--teal" id="endShareBtn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="18" cy="5" r="3" />
+                  <circle cx="6" cy="12" r="3" />
+                  <circle cx="18" cy="19" r="3" />
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+                </svg>
+                Share
+              </button>
+              <button class="btn btn--outline" id="replayBtn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="1 4 1 10 7 10" />
+                  <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10" />
+                </svg>
+                Replay
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /#magazine -->
+    </div><!-- /.magazine-wrapper -->
+
+    <!-- ============================================================
+       NAVIGATION BUTTONS (Glassmorphism / iPhone Style)
+       Prev + Page Indicator + Next — positioned at bottom center
+       ============================================================ -->
+    <div class="nav-controls" id="navControls" style="display:none;">
+      <!-- Previous Page Button -->
+      <button class="nav-btn nav-btn--prev" id="navPrevBtn" aria-label="Previous page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+      </button>
+      <!-- Page Indicator -->
+      <span class="nav-page-indicator" id="pageIndicator">1 / 10</span>
+      <!-- Next Page Button -->
+      <button class="nav-btn nav-btn--next" id="navNextBtn" aria-label="Next page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- ============================================================
+       TOAST NOTIFICATION
+       ============================================================ -->
+    <div class="toast-notification" id="toastNotification"></div>
+
+    <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- StPageFlip -->
+    <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+
+    <!-- App Scripts -->
+    <script src="js/intro-animation.js"></script>
+    <script src="js/flipbook-init.js"></script>
+    <script src="js/audio-controller.js"></script>
+    <script src="js/share-controller.js"></script>
+
+    <script>
+      /* ==================================================================
+         App Bootstrap — Orchestrates loading → click-to-start → intro → flipbook
+         ================================================================== */
+      (function () {
+        'use strict';
+
+        /*
+          CUSTOMISE: Edit the typewriter message below.
+          This is the animated text that types out on the final page (Page 10).
+          Write your heartfelt birthday message here!
+        */
+        const TYPEWRITER_TEXT = "You are one of a kind a masterpiece written in stardust and sunlight. " +
+          "Every year, you grow more radiant, more fearless, more you. " +
+          "This magazine is a small reminder that you are deeply loved, " +
+          "endlessly celebrated, and truly unforgettable. "
+
+        const loadingOverlay = document.getElementById('loadingOverlay');
+        const clickToStart = document.getElementById('clickToStart');
+        const introContainer = document.getElementById('introContainer');
+        const magazineWrapper = document.getElementById('magazineWrapper');
+        const navControls = document.getElementById('navControls');
+        const replayBtn = document.getElementById('replayBtn');
+        const navPrevBtn = document.getElementById('navPrevBtn');
+        const navNextBtn = document.getElementById('navNextBtn');
+
+        // ---- Phase 1: Wait for all images to load ----
+        window.addEventListener('load', () => {
+          // Small delay for smoothness
+          setTimeout(() => {
+            loadingOverlay.classList.add('hidden');
+            clickToStart.classList.remove('hidden');
+          }, 800);
+        });
+
+        // ---- Phase 2: Click-to-start ----
+        clickToStart.addEventListener('click', () => {
+          clickToStart.classList.add('hidden');
+
+          // Init audio and start playback
+          MagazineAudio.init();
+          MagazineAudio.start();
+
+          // Init share controller
+          MagazineShare.init();
+
+          // Show intro and run animation
+          introContainer.classList.remove('hidden');
+          MagazineIntro.init(() => {
+            // ---- Phase 3: Animation complete → Show flipbook ----
+            magazineWrapper.classList.add('visible');
+            navControls.style.display = 'flex';
+
+            // Initialize flipbook
+            MagazineFlipbook.init();
+          });
+        });
+
+        // ---- Navigation Buttons ----
+        if (navPrevBtn) {
+          navPrevBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            MagazineFlipbook.flipPrev();
+          });
+        }
+
+        if (navNextBtn) {
+          navNextBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            MagazineFlipbook.flipNext();
+          });
+        }
+
+        // ---- Replay Button ----
+        if (replayBtn) {
+          replayBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+
+            // Hide everything, reset
+            magazineWrapper.classList.remove('visible');
+            navControls.style.display = 'none';
+
+            // Reset typewriter
+            const target = document.getElementById('typewriterTarget');
+            if (target) {
+              target.textContent = '';
+              target.classList.remove('typewriter-cursor');
+            }
+            typewriterPlayed = false;
+
+            // Show intro again
+            setTimeout(() => {
+              introContainer.classList.remove('hidden');
+              introContainer.style.opacity = '1';
+
+              MagazineIntro.init(() => {
+                magazineWrapper.classList.add('visible');
+                navControls.style.display = 'flex';
+                MagazineFlipbook.init();
+              });
+            }, 300);
+          });
+        }
+
+        // ---- Typewriter Animation for Ending Page ----
+        let typewriterPlayed = false;
+
+        function startTypewriter() {
+          if (typewriterPlayed) return;
+          typewriterPlayed = true;
+
+          const target = document.getElementById('typewriterTarget');
+          if (!target) return;
+
+          target.textContent = '';
+          target.classList.add('typewriter-cursor');
+
+          let i = 0;
+          const speed = 35; // ms per character
+
+          function type() {
+            if (i < TYPEWRITER_TEXT.length) {
+              target.textContent += TYPEWRITER_TEXT.charAt(i);
+              i++;
+              setTimeout(type, speed);
+            } else {
+              // Done — remove cursor after a beat
+              setTimeout(() => {
+                target.classList.remove('typewriter-cursor');
+              }, 1500);
+            }
+          }
+
+          // Slight delay before starting
+          setTimeout(type, 600);
+        }
+
+        // Expose for flipbook to call
+        window.MagazineEnding = { startTypewriter: startTypewriter };
+
+      })();
+    </script>
+</body>
+
+</html>
